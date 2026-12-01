@@ -122,7 +122,7 @@ const RGB={"ink":"rgba(31,59,87,1)","alt":"rgba(181,101,29,1)"};
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const TIP=$('#tip');
 const M=DATA.meta, PARTS=DATA.parts, NODES=DATA.nodes, EDGES=DATA.edges;
-let FILTER='all', FILTERV='all';
+let FILTER='all', FILTERV=(document.querySelector('[data-f].on')||{dataset:{f:'all'}}).dataset.f;
 const PCOL=PARTS.map((p,i)=>PAL[i%PAL.length]);
 const MAXD=Math.max(1,...NODES.map(n=>n.d));
 const crossOK=e=>e.cross;
