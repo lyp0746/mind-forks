@@ -51,7 +51,7 @@ source/                 唯一正文来源
   front_*.html          总纲、导论、怎么读、六核速查
   ch01.html … ch25.html 章（h2.chapter + h3 编号 + h4 子节）
   back_*.html           尾声、后记、系列页
-  appendix_a.html … d   4 个附录
+  appendix_b.html … f   5 个附录（B 数据与案例／C 协议与稳健性／D 可证伪登记簿／E 工具与清单／F 否证线总表）
 assets/svg/             25 幅插图 + cover.svg
 assets/css/             paper / book / ereader
 analysis/               make_figures / make_cover / audit
