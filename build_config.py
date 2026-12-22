@@ -13,7 +13,7 @@ FRONT = [
 BACK = [
     ('尾声\u3000六核之后：心理学还会再分岔', 'back_epilogue.html', 'apxe'),
     ('后记\u3000写给准备走进咨询室的人', 'back_postscript.html', 'apxp'),
-    ('本系列（九本书）', 'back_series.html', 'apxs'),
+    ('本系列', 'back_series.html', 'apxs'),
     ('术语表', 'back_glossary.html', 'apxg'),
     ('参考文献与延伸阅读', 'back_references.html', 'apxr'),
     ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
