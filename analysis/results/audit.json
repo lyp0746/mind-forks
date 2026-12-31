@@ -51,5 +51,66 @@
   "A5_refs": {
     "bad": []
   },
-  "A6_hygiene": []
+  "A6_hygiene": [],
+  "A7_traces": {
+    "patterns": [
+      "访谈轮次编号",
+      "取数动作"
+    ],
+    "total": 0,
+    "by_label": {
+      "访谈轮次编号": 0,
+      "取数动作": 0
+    },
+    "hits": []
+  },
+  "A5_docs_appendix": {
+    "appendix_files": [
+      "appendix_b.html",
+      "appendix_c.html",
+      "appendix_d.html",
+      "appendix_e.html",
+      "appendix_f.html"
+    ],
+    "letters": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "sections": [
+      "B.1",
+      "B.2",
+      "B.3",
+      "C.1",
+      "D.1",
+      "D.2",
+      "D.3",
+      "E.1",
+      "E.10",
+      "E.11",
+      "E.12",
+      "E.13",
+      "E.14",
+      "E.15",
+      "E.16",
+      "E.17",
+      "E.18",
+      "E.19",
+      "E.2",
+      "E.20",
+      "E.21",
+      "E.3",
+      "E.4",
+      "E.5",
+      "E.6",
+      "E.7",
+      "E.8",
+      "E.9"
+    ],
+    "tables": 8,
+    "figures": 0,
+    "bad": []
+  }
 }
